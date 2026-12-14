@@ -1,0 +1,10 @@
+# Build output
+Debug/
+Release/
+
+# Local IDE files (contain machine-specific settings)
+.settings/
+*.launch
+
+# ST documents (copyrighted, link to them instead)
+*.pdf
